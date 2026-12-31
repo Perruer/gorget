@@ -20,6 +20,13 @@ Utilizing the model [madhurjindal/autonlp-Gibberish-Detector-492513457](https://
 
     This model sometimes overtriggers on valid text with `mild gibberish` label. In that case, you can increase the threshold or patch the `_gibberish_labels` parameter.
 
+!!! note
+
+    If you use this scanner in research, please cite the model:
+    Madhur Jindal, "Gibberish Detector: High-Accuracy Text Classification Model",
+    [arXiv:2612.44778](https://arxiv.org/abs/2612.44778), 2026.
+    The BibTeX entry is on the [model card](https://huggingface.co/madhurjindal/autonlp-Gibberish-Detector-492513457).
+
 ## Usage
 
 ```python

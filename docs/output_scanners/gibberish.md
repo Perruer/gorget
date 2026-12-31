@@ -16,6 +16,13 @@ This scanner aims to mitigate these issues by scrutinizing LLM outputs for gibbe
 
 Utilizing the model [madhurjindal/autonlp-Gibberish-Detector-492513457](https://huggingface.co/madhurjindal/autonlp-Gibberish-Detector-492513457), this scanner is capable of distinguishing between meaningful English text and gibberish.
 
+!!! note
+
+    If you use this scanner in research, please cite the model:
+    Madhur Jindal, "Gibberish Detector: High-Accuracy Text Classification Model",
+    [arXiv:2612.44778](https://arxiv.org/abs/2612.44778), 2026.
+    The BibTeX entry is on the [model card](https://huggingface.co/madhurjindal/autonlp-Gibberish-Detector-492513457).
+
 ## Usage
 
 ```python
